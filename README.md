@@ -681,6 +681,7 @@ This content corresponds to the main text.
 |2023  |MEAS SCI TECHNOL |  FDO-Calibr | [FDO-Calibr: visual-aided IMU calibration based on frequency-domain optimization](https://imumaster-1257689502.cos.ap-shanghai.myqcloud.com/2023/02/FDO-Calibr-visual-aided-IMU-calibration-based-on-frequency-domain-optimization.pdf)                     | N/A       | 
 | 2024  | arxiv |  HiFi-CS  |[Towards Open Vocabulary Visual Grounding For Robotic Grasping Using Vision-Language Models](https://arxiv.org/pdf/2409.10419)  | N/A  |
 |   2025     | ECCV  | Ferret-UI  | [Grounded Mobile UI Understanding with Multimodal LLMs](https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/08095.pdf)  | N/A  |
+| 2026 | N/A | Deixis | [Deixis: Here, There, Nowhere. Small Multilingual Vision-Language Models That Point, Box, Drag, and Refuse](https://deixisai.com/research) | [Code](https://github.com/EschatiaLabs/Deixis) / [Models](https://huggingface.co/eschatialabs/Deixis-4B) |
 
 ## 3.8 Multi-image Grounding
 | Year | Venue | Name   | Paper Title / Paper Link | Code / Project |
